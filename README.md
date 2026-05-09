@@ -19,8 +19,8 @@ Brain-Tumor-Project/ ├── Social_Informatics/ │ ├── brain_tumor_cla
 🔬 Social Informatics Part
 
 Dataset
-Type: MRI Brain Scan Images
-Classes: Normal, Glioma Tumor, Meningioma Tumor, Pituitary Tumor
+Type: MRI Brain Scan Images 
+Classes: Normal, Glioma Tumor, Meningioma Tumor, Pituitary Tumor 
 Total Images: 3,096
 Models Used
 Model	Accuracy	AUC
