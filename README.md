@@ -1,4 +1,5 @@
 🧠 Brain Tumor Project
+
 A comprehensive Brain Tumor Analysis project submitted for two courses:
 
 Social Informatics — MRI Image Classification using Machine Learning
@@ -8,10 +9,15 @@ Big Data — Patient Records Analysis using Big Data tools
 [ABD ELrahman Abo Arab]
 [Abdelrahman Mohamed Awad]
 [Mhmd Magdy]
+
+
 📁 Project Structure
 Brain-Tumor-Project/ ├── Social_Informatics/ │ ├── brain_tumor_classifier_colab.py │ └── requirements.txt │ ├── Big_Data/ │ ├── big_data_brain_tumor.py │ ├── brain_tumor_dataset.csv │ ├── requirements.txt │ ├── Dockerfile │ └── charts/ │ ├── chart1_bar_tumor_type.png │ ├── chart2_pie_treatment_response.png │ ├── chart3_line_survival_by_age.png │ ├── chart4_histogram_tumor_size.png │ ├── chart5_scatter_size_vs_survival.png │ └── chart6_heatmap_correlation.png │ └── README.md
 
+
+
 🔬 Social Informatics Part
+
 Dataset
 Type: MRI Brain Scan Images
 Classes: Normal, Glioma Tumor, Meningioma Tumor, Pituitary Tumor
